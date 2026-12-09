@@ -49,19 +49,27 @@ Passionné par la programmation depuis plus de **8 ans**, je suis développeur *
 
 <br>
 
-## 📦 Dépôts publics notables
+## 📦 Dépôts publics
 
-<table>
-<tr><th align="left">Projet</th><th align="left">Description</th><th align="left">Stack</th><th align="left">★</th></tr>
-<tr><td><a href="https://github.com/JulesZYTB/BloumeGen-Bot-V18-By-JulesZ"><b>BloumeGen-Bot-V18-By-JulesZ</b></a></td><td>Bot Discord générateur d'items, commandes avancées</td><td>JavaScript</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/BloumeGen-Bot-V18-By-JulesZ?style=flat-square&label="></td></tr>
-<tr><td><a href="https://github.com/JulesZYTB/discord-collectibles-downloader"><b>discord-collectibles-downloader</b></a></td><td>Scraper d'avatar decorations, profile effects &amp; nameplates Discord</td><td>Python</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/discord-collectibles-downloader?style=flat-square&label="></td></tr>
-<tr><td><a href="https://github.com/JulesZYTB/infinityboost-bot-v4"><b>infinityboost-bot-v4</b></a></td><td>Bot Discord — moteur InfinityBoost v4</td><td>JavaScript</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/infinityboost-bot-v4?style=flat-square&label="></td></tr>
-<tr><td><a href="https://github.com/JulesZYTB/InfinityBoost-Bot-API"><b>InfinityBoost-Bot-API</b></a></td><td>API du bot InfinityBoost</td><td>JavaScript</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/InfinityBoost-Bot-API?style=flat-square&label="></td></tr>
-<tr><td><a href="https://github.com/JulesZYTB/BloumeGen-bot-API"><b>BloumeGen-bot-API</b></a></td><td>API pour consulter le stock et générer des comptes via BloumeGen</td><td>JavaScript</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/BloumeGen-bot-API?style=flat-square&label="></td></tr>
-<tr><td><a href="https://github.com/JulesZYTB/THEBOYTOOLS"><b>THEBOYTOOLS</b></a></td><td>Reconstruction professionnelle de l'infrastructure THEBOY TOOLS</td><td>Python</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/THEBOYTOOLS?style=flat-square&label="></td></tr>
-<tr><td><a href="https://github.com/JulesZYTB/SkillSync"><b>SkillSync</b></a></td><td>Brief Simplon : UML, maquettes, API REST sécurisée &amp; interface React</td><td>TypeScript</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/SkillSync?style=flat-square&label="></td></tr>
-<tr><td><a href="https://github.com/JulesZYTB/cs2-dumper"><b>cs2-dumper</b></a></td><td>CS2 Offset dumper</td><td>C++</td><td><img src="https://img.shields.io/github/stars/JulesZYTB/cs2-dumper?style=flat-square&label="></td></tr>
-</table>
+Inventaire complet, synchronisé automatiquement depuis l'API GitHub — régénéré chaque jour par [`scripts/sync-repos.mjs`](scripts/sync-repos.mjs).
+
+<!-- REPOS:START -->
+| Dépôt | Description | Langage | Stars | Forks |
+|---|---|---|---|---|
+| [BloumeGen-Bot-V18-By-JulesZ](https://github.com/JulesZYTB/BloumeGen-Bot-V18-By-JulesZ) | BloumeGen Bot V18 By JulesZ - Grenerateur d'item pour discord avec des commande bien plus pratique ! | JavaScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/BloumeGen-Bot-V18-By-JulesZ?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/BloumeGen-Bot-V18-By-JulesZ?style=flat-square&label=%F0%9F%8D%B4) |
+| [discord-collectibles-downloader](https://github.com/JulesZYTB/discord-collectibles-downloader) | ✨ The ultimate Discord Collectibles & Profile Assets Downloader! Scrape 1000+ Avatar Decorations, Profile Effects, Nameplates & Borders in seconds with proxy support & live speed stats. | Python | ![stars](https://img.shields.io/github/stars/JulesZYTB/discord-collectibles-downloader?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/discord-collectibles-downloader?style=flat-square&label=%F0%9F%8D%B4) |
+| [infinityboost-bot-v4](https://github.com/JulesZYTB/infinityboost-bot-v4) | — | JavaScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/infinityboost-bot-v4?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/infinityboost-bot-v4?style=flat-square&label=%F0%9F%8D%B4) |
+| [InfinityBoost-Bot-API](https://github.com/JulesZYTB/InfinityBoost-Bot-API) | — | JavaScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/InfinityBoost-Bot-API?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/InfinityBoost-Bot-API?style=flat-square&label=%F0%9F%8D%B4) |
+| [BloumeGen-bot-API](https://github.com/JulesZYTB/BloumeGen-bot-API) | Un bot discord qui utilise l'api de BloumeGen pour voir le stock et gen des comptes ! | JavaScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/BloumeGen-bot-API?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/BloumeGen-bot-API?style=flat-square&label=%F0%9F%8D%B4) |
+| [horna](https://github.com/JulesZYTB/horna) | — | — | ![stars](https://img.shields.io/github/stars/JulesZYTB/horna?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/horna?style=flat-square&label=%F0%9F%8D%B4) |
+| [THEBOYTOOLS](https://github.com/JulesZYTB/THEBOYTOOLS) | This project represents a professional-grade reconstruction of the **THEBOY TOOLS** infrastructure. | Python | ![stars](https://img.shields.io/github/stars/JulesZYTB/THEBOYTOOLS?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/THEBOYTOOLS?style=flat-square&label=%F0%9F%8D%B4) |
+| [SkillSync](https://github.com/JulesZYTB/SkillSync) | Collaboration basée sur les compétences, projets, tache : brief "Conception d’une application web : UML, maquettes, API REST sécurisée et interface React" . | TypeScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/SkillSync?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/SkillSync?style=flat-square&label=%F0%9F%8D%B4) |
+| [cs2-dumper](https://github.com/JulesZYTB/cs2-dumper) | CS2 Offset for S1mpl3Ch3at3 | C++ | ![stars](https://img.shields.io/github/stars/JulesZYTB/cs2-dumper?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/cs2-dumper?style=flat-square&label=%F0%9F%8D%B4) |
+| [InfinityBoostTool-Update](https://github.com/JulesZYTB/InfinityBoostTool-Update) | — | — | ![stars](https://img.shields.io/github/stars/JulesZYTB/InfinityBoostTool-Update?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/InfinityBoostTool-Update?style=flat-square&label=%F0%9F%8D%B4) |
+| [notefy_v2](https://github.com/JulesZYTB/notefy_v2) | — | TypeScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/notefy_v2?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/notefy_v2?style=flat-square&label=%F0%9F%8D%B4) |
+
+<sub>Auto-généré par `scripts/sync-repos.mjs` — dernière exécution : 2026-12-09T12:14:31.175Z</sub>
+<!-- REPOS:END -->
 
 <sub>⭐ badges live (shields.io). Voir <a href="https://github.com/JulesZYTB?tab=repositories">tous mes dépôts publics ↗</a>.</sub>
 
@@ -128,6 +136,9 @@ Co-fondateur & Directeur Général d'une petite équipe qui conçoit et exploite
 <div align="center">
 
 🌐 **[julesb.dev](https://julesb.dev)** &nbsp;·&nbsp; **[bloume.fr](https://bloume.fr)** &nbsp;·&nbsp; **[bloume.chat/bloumechat](https://bloume.chat/bloumechat)**
+
+<sub>Dépôts publics synchronisés par le workflow <a href=".github/workflows/update-readme.yml">update-readme</a>.</sub>
+<!-- last-synced: 2026-12-09T12:14:38Z -->
 
 © 2026 **Jules Beaufort (MrX)**. Tous droits réservés.
 

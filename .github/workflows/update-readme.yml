@@ -1,0 +1,42 @@
+name: update-readme
+
+on:
+  schedule:
+    # Every day at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  sync-repos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Refresh "last updated" marker
+        run: |
+          STAMP="<!-- last-synced: $(date -u +'%Y-%m-%dT%H:%M:%SZ') -->"
+          if grep -q '<!-- last-synced:' README.md; then
+            sed -i "s|<!-- last-synced:.*-->|$STAMP|" README.md
+          else
+            printf '\n%s\n' "$STAMP" >> README.md
+          fi
+
+      - name: Sync public repositories table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-repos.mjs
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: sync public repos table [skip ci]"
+          git push
