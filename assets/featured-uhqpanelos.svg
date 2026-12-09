@@ -1,0 +1,33 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1e17"/>
+      <stop offset="100%" stop-color="#15291f"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+      <animate attributeName="x1" values="-30%;130%" dur="3.5s" begin="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="70%;230%" dur="3.5s" begin="2.4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="150" rx="18"/></clipPath>
+    <style>
+      .dot { animation: pulse 2s ease-in-out infinite; transform-origin: 56px 34px; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)"><rect width="1200" height="150" fill="url(#bg)"/></g>
+  <rect x="1" y="1" width="1198" height="148" rx="18" fill="none" stroke="url(#border)" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="148" rx="18" fill="none" stroke="#214031"/>
+
+  <circle class="dot" cx="56" cy="34" r="4" fill="#22c55e"/>
+  <text x="70" y="39" font-size="12" font-weight="700" fill="#86efac">★ FEATURED</text>
+
+  <text x="40" y="78" font-size="30" font-weight="800" fill="#f8fafc">🛰️ UHQ Panel OS</text>
+  <text x="40" y="110" font-size="15" fill="#cbd5e1">Panel self-hosted open source (MIT) pour gérer, superviser et revendre des proxies — 11 add-ons officiels.</text>
+  <text x="40" y="134" font-size="12" fill="#64748b">NestJS · React/Vite · Prisma · Docker · MIT</text>
+
+  <text x="1160" y="78" font-size="13" font-weight="700" fill="#4ade80" text-anchor="end">Open source ↗</text>
+  <text x="1160" y="134" font-size="13" font-weight="600" fill="#4ade80" text-anchor="end">📖 uhq-panel-os-docs.bloume.fr</text>
+</svg>

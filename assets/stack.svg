@@ -1,0 +1,59 @@
+<svg width="1200" height="90" viewBox="0 0 1200 90" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d0f1a"/>
+      <stop offset="50%" stop-color="#161425"/>
+      <stop offset="100%" stop-color="#0d0f1a"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="90" rx="18"/></clipPath>
+    <style>
+      .pill circle { animation: pillpulse 2.8s ease-in-out infinite; }
+      @keyframes pillpulse { 0%,100% { opacity: 1; r: 4; } 50% { opacity: 0.4; r: 5; } }
+      .d0 circle { animation-delay: 0.0s; } .d1 circle { animation-delay: 0.25s; }
+      .d2 circle { animation-delay: 0.5s; } .d3 circle { animation-delay: 0.75s; }
+      .d4 circle { animation-delay: 1.0s; } .d5 circle { animation-delay: 1.25s; }
+      .d6 circle { animation-delay: 1.5s; } .d7 circle { animation-delay: 1.75s; }
+      .d8 circle { animation-delay: 2.0s; } .d9 circle { animation-delay: 2.25s; }
+      .d10 circle { animation-delay: 2.5s; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="90" fill="url(#bg)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="88" rx="18" fill="none" stroke="#2d2b4a"/>
+
+  <g font-size="15" font-weight="600" fill="#e2e8f0">
+    <g class="pill d0"><circle cx="48" cy="45" r="4" fill="#818cf8"/></g>
+    <text x="60" y="50">Next.js</text>
+
+    <g class="pill d1"><circle cx="150" cy="45" r="4" fill="#61dafb"/></g>
+    <text x="162" y="50">React</text>
+
+    <g class="pill d2"><circle cx="238" cy="45" r="4" fill="#e0234e"/></g>
+    <text x="250" y="50">NestJS</text>
+
+    <g class="pill d3"><circle cx="336" cy="45" r="4" fill="#3178c6"/></g>
+    <text x="348" y="50">TypeScript</text>
+
+    <g class="pill d4"><circle cx="462" cy="45" r="4" fill="#ffd43b"/></g>
+    <text x="474" y="50">Python</text>
+
+    <g class="pill d5"><circle cx="554" cy="45" r="4" fill="#316192"/></g>
+    <text x="566" y="50">PostgreSQL</text>
+
+    <g class="pill d6"><circle cx="684" cy="45" r="4" fill="#38bdf8"/></g>
+    <text x="696" y="50">Prisma</text>
+
+    <g class="pill d7"><circle cx="772" cy="45" r="4" fill="#0db7ed"/></g>
+    <text x="784" y="50">Docker</text>
+
+    <g class="pill d8"><circle cx="866" cy="45" r="4" fill="#635bff"/></g>
+    <text x="878" y="50">Stripe</text>
+
+    <g class="pill d9"><circle cx="954" cy="45" r="4" fill="#f55036"/></g>
+    <text x="966" y="50">Groq AI</text>
+
+    <g class="pill d10"><circle cx="1050" cy="45" r="4" fill="#ec4899"/></g>
+    <text x="1062" y="50">LiveKit</text>
+  </g>
+</svg>
