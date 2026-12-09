@@ -96,10 +96,12 @@ Inventaire complet, synchronisé automatiquement depuis l'API GitHub — régén
   <img src="https://ghchart.rshah.org/6366f1/JulesZYTB" alt="Jules's GitHub contribution chart" width="100%" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JulesZYTB&theme=tokyonight" alt="Most commit language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JulesZYTB&theme=tokyonight&utcOffset=1" alt="Productive time" />
-</div>
+<sub>Les 2 graphiques ci-dessous sont générés par <a href="scripts/generate-activity-svgs.mjs"><code>scripts/generate-activity-svgs.mjs</code></a> : all-time (depuis la création du compte), sur tous les dépôts contribués (perso, Bloume SAS, collègues) — pas une fenêtre glissante de 90 jours.</sub>
+
+<p align="center">
+  <img src="assets/stat-top-repos.svg" width="49%" alt="Commits all-time par dépôt" />
+  <img src="assets/stat-top-languages.svg" width="49%" alt="Commits all-time par langage" />
+</p>
 
 <br>
 
@@ -149,7 +151,7 @@ Co-fondateur & Directeur Général d'une petite équipe qui conçoit et exploite
 🌐 **[julesb.dev](https://julesb.dev)** &nbsp;·&nbsp; **[bloume.fr](https://bloume.fr)** &nbsp;·&nbsp; **[bloume.chat/bloumechat](https://bloume.chat/bloumechat)**
 
 <sub>Dépôts publics synchronisés par le workflow <a href=".github/workflows/update-readme.yml">update-readme</a>.</sub>
-<!-- last-synced: 2026-12-09T12:14:38Z -->
+<!-- last-synced: 2026-12-09T12:31:37Z -->
 
 © 2026 **Jules Beaufort (MrX)**. Tous droits réservés.
 

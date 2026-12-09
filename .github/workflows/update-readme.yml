@@ -33,10 +33,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-repos.mjs
 
+      - name: Regenerate all-time activity SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-activity-svgs.mjs
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: sync public repos table [skip ci]"
+          git add README.md assets/stat-top-repos.svg assets/stat-top-languages.svg
+          git diff --cached --quiet || git commit -m "chore: sync public repos table + activity SVGs [skip ci]"
           git push

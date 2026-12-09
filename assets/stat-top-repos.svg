@@ -1,0 +1,45 @@
+<svg width="580" height="336" viewBox="0 0 580 336" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0f1a"/>
+      <stop offset="100%" stop-color="#15132a"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="580" height="336" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)"><rect width="580" height="336" fill="url(#bg)"/></g>
+  <rect x="1" y="1" width="578" height="334" rx="18" fill="none" stroke="#2d2b4a"/>
+  <text x="28" y="34" font-size="18" font-weight="800" fill="#f8fafc">Commits all-time par dépôt</text>
+  <text x="28" y="54" font-size="12" fill="#94a3b8">Tous les dépôts où j'ai contribué (perso, Bloume SAS, collègues) — pas seulement les 90 derniers jours</text>
+  
+      <text x="28" y="90" font-size="13" fill="#e2e8f0">BloumeSAS/UHQ-Panel-OS</text>
+      <rect x="230" y="78" width="330" height="12" rx="6" fill="#60a5fa" />
+      <text x="570" y="88" font-size="12" fill="#94a3b8">628</text>
+
+      <text x="28" y="120" font-size="13" fill="#e2e8f0">BloumeSAS/bloumechat-app</text>
+      <rect x="230" y="108" width="180.76433121019107" height="12" rx="6" fill="#60a5fa" />
+      <text x="420.7643312101911" y="118" font-size="12" fill="#94a3b8">344</text>
+
+      <text x="28" y="150" font-size="13" fill="#e2e8f0">BloumeSAS/BloumeID</text>
+      <rect x="230" y="138" width="180.2388535031847" height="12" rx="6" fill="#60a5fa" />
+      <text x="420.2388535031847" y="148" font-size="12" fill="#94a3b8">343</text>
+
+      <text x="28" y="180" font-size="13" fill="#e2e8f0">BloumeSAS/UHQ-Panel-OS-Docs</text>
+      <rect x="230" y="168" width="115.0796178343949" height="12" rx="6" fill="#60a5fa" />
+      <text x="355.07961783439487" y="178" font-size="12" fill="#94a3b8">219</text>
+
+      <text x="28" y="210" font-size="13" fill="#e2e8f0">BloumeSAS/XAuth</text>
+      <rect x="230" y="198" width="112.45222929936305" height="12" rx="6" fill="#60a5fa" />
+      <text x="352.45222929936307" y="208" font-size="12" fill="#94a3b8">214</text>
+
+      <text x="28" y="240" font-size="13" fill="#e2e8f0">BloumeSAS/bloumechat-bot-starter</text>
+      <rect x="230" y="228" width="40.98726114649681" height="12" rx="6" fill="#60a5fa" />
+      <text x="280.9872611464968" y="238" font-size="12" fill="#94a3b8">78</text>
+
+      <text x="28" y="270" font-size="13" fill="#e2e8f0">JulesZYTB/InfinityBoost-Bot-API</text>
+      <rect x="230" y="258" width="35.732484076433124" height="12" rx="6" fill="#60a5fa" />
+      <text x="275.73248407643314" y="268" font-size="12" fill="#94a3b8">68</text>
+
+      <text x="28" y="300" font-size="13" fill="#e2e8f0">JulesZYTB/SkillSync</text>
+      <rect x="230" y="288" width="31.0031847133758" height="12" rx="6" fill="#60a5fa" />
+      <text x="271.0031847133758" y="298" font-size="12" fill="#94a3b8">59</text>
+</svg>
