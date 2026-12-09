@@ -81,9 +81,11 @@ Inventaire complet, synchronisé automatiquement depuis l'API GitHub — régén
 
 ## 📊 Statistiques GitHub
 
+<sub>Les commits comptent sur tous les dépôts où j'ai contribué (<code>include_all_commits</code>), pas seulement les miens ; <code>count_private=true</code> inclut aussi mon activité privée.</sub>
+
 <div align="center">
-  <img src="https://github-readme-stats-one.vercel.app/api?username=JulesZYTB&show_icons=true&theme=tokyonight&count_private=true" alt="Jules's GitHub stats" height="180" />
-  <img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=JulesZYTB&layout=compact&theme=tokyonight&hide=html,css" alt="Top Langs" height="180" />
+  <img src="https://github-readme-stats-one.vercel.app/api?username=JulesZYTB&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" alt="Jules's GitHub stats" height="180" />
+  <img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=JulesZYTB&layout=compact&theme=tokyonight&hide=html,css&count_private=true" alt="Top Langs" height="180" />
 </div>
 
 <div align="center">
@@ -92,6 +94,11 @@ Inventaire complet, synchronisé automatiquement depuis l'API GitHub — régén
 
 <div align="center">
   <img src="https://ghchart.rshah.org/6366f1/JulesZYTB" alt="Jules's GitHub contribution chart" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JulesZYTB&theme=tokyonight" alt="Most commit language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JulesZYTB&theme=tokyonight&utcOffset=1" alt="Productive time" />
 </div>
 
 <br>
