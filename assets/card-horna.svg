@@ -12,10 +12,10 @@
   </g>
   <rect x="1" y="1" width="578" height="188" rx="18" fill="none" stroke="#3b3660"/>
   <rect class="bar" x="28" y="26" width="34" height="5" rx="2.5" fill="#a78bfa"/>
-  <text x="482" y="33" font-size="12" font-weight="700" fill="#facc15" text-anchor="end">Open Source</text>
-  <text x="28" y="64" font-size="22" font-weight="800" fill="#f1f5f9">⚡ BloumeGen Bot V18</text>
-  <text x="28" y="92" font-size="14" fill="#cbd5e1">Bot Discord générateur d'items avec des commandes</text>
-  <text x="28" y="112" font-size="14" fill="#cbd5e1">bien plus pratiques que les versions précédentes.</text>
-  <text x="28" y="150" font-size="12" fill="#64748b">JavaScript · Node.js · Discord.js</text>
-  <text x="28" y="172" font-size="13" fill="#a78bfa" font-weight="600">⭐ github.com/JulesZYTB/BloumeGen-Bot-V18-By-JulesZ</text>
+  <text x="482" y="33" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">Releases</text>
+  <text x="28" y="64" font-size="22" font-weight="800" fill="#f1f5f9">⚡ Horna</text>
+  <text x="28" y="92" font-size="14" fill="#cbd5e1">Scanner de fichiers massifs (50+ Go) accéléré SIMD AVX2,</text>
+  <text x="28" y="112" font-size="14" fill="#cbd5e1">100M+ lignes/sec, reprise sur interruption.</text>
+  <text x="28" y="150" font-size="12" fill="#64748b">Windows · exécutable autonome · auto-update</text>
+  <text x="28" y="172" font-size="13" fill="#a78bfa" font-weight="600">⭐ github.com/JulesZYTB/horna</text>
 </svg>

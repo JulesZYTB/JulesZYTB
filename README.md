@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=60&pause=1000&color=0066FF&center=true&vCenter=true&width=1000&height=150&lines=Jules+Beaufort;Full+Stack+Developer;AI+Enthusiast" alt="Header Banner" />
+</div>
+
 <img src="assets/hero.svg" width="100%" alt="Jules Beaufort (MrX) — Co-fondateur & Directeur Général @ Bloume SAS">
 
 <br>
@@ -39,7 +43,7 @@ Passionné par la programmation depuis plus de **8 ans**, je suis développeur *
   <a href="https://bloume.fr"><img src="assets/card-bloumesas.svg" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/JulesZYTB/BloumeGen-Bot-V18-By-JulesZ"><img src="assets/card-bloumegen.svg" width="49%"></a>
+  <a href="https://github.com/JulesZYTB/horna"><img src="assets/card-horna.svg" width="49%"></a>
   <a href="https://github.com/JulesZYTB/discord-collectibles-downloader"><img src="assets/card-discord-collectibles.svg" width="49%"></a>
 </p>
 
@@ -87,7 +91,7 @@ Inventaire complet, synchronisé automatiquement depuis l'API GitHub — régén
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JulesZYTB&theme=tokyonight-duo" width="100%" />
+  <img src="https://ghchart.rshah.org/6366f1/JulesZYTB" alt="Jules's GitHub contribution chart" width="100%" />
 </div>
 
 <br>
