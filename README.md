@@ -72,7 +72,7 @@ Inventaire complet, synchronisé automatiquement depuis l'API GitHub — régén
 | [InfinityBoostTool-Update](https://github.com/JulesZYTB/InfinityBoostTool-Update) | — | — | ![stars](https://img.shields.io/github/stars/JulesZYTB/InfinityBoostTool-Update?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/InfinityBoostTool-Update?style=flat-square&label=%F0%9F%8D%B4) |
 | [notefy_v2](https://github.com/JulesZYTB/notefy_v2) | — | TypeScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/notefy_v2?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/notefy_v2?style=flat-square&label=%F0%9F%8D%B4) |
 
-<sub>Auto-généré par `scripts/sync-repos.mjs` — dernière exécution : 2026-12-10T21:31:17.521Z</sub>
+<sub>Auto-généré par `scripts/sync-repos.mjs` — dernière exécution : 2026-12-11T22:33:15.376Z</sub>
 <!-- REPOS:END -->
 
 <sub>⭐ badges live (shields.io). Voir <a href="https://github.com/JulesZYTB?tab=repositories">tous mes dépôts publics ↗</a>.</sub>
@@ -151,7 +151,7 @@ Co-fondateur & Directeur Général d'une petite équipe qui conçoit et exploite
 🌐 **[julesb.dev](https://julesb.dev)** &nbsp;·&nbsp; **[bloume.fr](https://bloume.fr)** &nbsp;·&nbsp; **[bloume.chat/bloumechat](https://bloume.chat/bloumechat)**
 
 <sub>Dépôts publics synchronisés par le workflow <a href=".github/workflows/update-readme.yml">update-readme</a>.</sub>
-<!-- last-synced: 2026-12-10T21:31:17Z -->
+<!-- last-synced: 2026-12-11T22:33:14Z -->
 
 © 2026 **Jules Beaufort (MrX)**. Tous droits réservés.
 
