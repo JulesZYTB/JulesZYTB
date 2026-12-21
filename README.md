@@ -69,10 +69,11 @@ Inventaire complet, synchronisé automatiquement depuis l'API GitHub — régén
 | [THEBOYTOOLS](https://github.com/JulesZYTB/THEBOYTOOLS) | This project represents a professional-grade reconstruction of the **THEBOY TOOLS** infrastructure. | Python | ![stars](https://img.shields.io/github/stars/JulesZYTB/THEBOYTOOLS?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/THEBOYTOOLS?style=flat-square&label=%F0%9F%8D%B4) |
 | [SkillSync](https://github.com/JulesZYTB/SkillSync) | Collaboration basée sur les compétences, projets, tache : brief "Conception d’une application web : UML, maquettes, API REST sécurisée et interface React" . | TypeScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/SkillSync?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/SkillSync?style=flat-square&label=%F0%9F%8D%B4) |
 | [cs2-dumper](https://github.com/JulesZYTB/cs2-dumper) | CS2 Offset for S1mpl3Ch3at3 | C++ | ![stars](https://img.shields.io/github/stars/JulesZYTB/cs2-dumper?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/cs2-dumper?style=flat-square&label=%F0%9F%8D%B4) |
+| [badges-demo](https://github.com/JulesZYTB/badges-demo) | Small demo repository | — | ![stars](https://img.shields.io/github/stars/JulesZYTB/badges-demo?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/badges-demo?style=flat-square&label=%F0%9F%8D%B4) |
 | [InfinityBoostTool-Update](https://github.com/JulesZYTB/InfinityBoostTool-Update) | — | — | ![stars](https://img.shields.io/github/stars/JulesZYTB/InfinityBoostTool-Update?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/InfinityBoostTool-Update?style=flat-square&label=%F0%9F%8D%B4) |
 | [notefy_v2](https://github.com/JulesZYTB/notefy_v2) | — | TypeScript | ![stars](https://img.shields.io/github/stars/JulesZYTB/notefy_v2?style=flat-square&label=%E2%AD%90) | ![forks](https://img.shields.io/github/forks/JulesZYTB/notefy_v2?style=flat-square&label=%F0%9F%8D%B4) |
 
-<sub>Auto-généré par `scripts/sync-repos.mjs` — dernière exécution : 2026-12-20T11:17:42.646Z</sub>
+<sub>Auto-généré par `scripts/sync-repos.mjs` — dernière exécution : 2026-12-21T13:40:45.961Z</sub>
 <!-- REPOS:END -->
 
 <sub>⭐ badges live (shields.io). Voir <a href="https://github.com/JulesZYTB?tab=repositories">tous mes dépôts publics ↗</a>.</sub>
@@ -151,7 +152,7 @@ Co-fondateur & Directeur Général d'une petite équipe qui conçoit et exploite
 🌐 **[julesb.dev](https://julesb.dev)** &nbsp;·&nbsp; **[bloume.fr](https://bloume.fr)** &nbsp;·&nbsp; **[bloume.chat/bloumechat](https://bloume.chat/bloumechat)**
 
 <sub>Dépôts publics synchronisés par le workflow <a href=".github/workflows/update-readme.yml">update-readme</a>.</sub>
-<!-- last-synced: 2026-12-20T11:17:42Z -->
+<!-- last-synced: 2026-12-21T13:40:45Z -->
 
 © 2026 **Jules Beaufort (MrX)**. Tous droits réservés.
 
