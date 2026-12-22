@@ -13,19 +13,19 @@
   
       <text x="28" y="90" font-size="13" fill="#e2e8f0">TypeScript</text>
       <rect x="230" y="78" width="330" height="12" rx="6" fill="#3178c6" />
-      <text x="570" y="88" font-size="12" fill="#94a3b8">2 401</text>
+      <text x="570" y="88" font-size="12" fill="#94a3b8">2 464</text>
 
       <text x="28" y="120" font-size="13" fill="#e2e8f0">Vue</text>
-      <rect x="230" y="108" width="30.64972927946689" height="12" rx="6" fill="#41b883" />
-      <text x="270.6497292794669" y="118" font-size="12" fill="#94a3b8">223</text>
+      <rect x="230" y="108" width="31.205357142857142" height="12" rx="6" fill="#41b883" />
+      <text x="271.20535714285717" y="118" font-size="12" fill="#94a3b8">233</text>
 
       <text x="28" y="150" font-size="13" fill="#e2e8f0">JavaScript</text>
-      <rect x="230" y="138" width="24.05247813411079" height="12" rx="6" fill="#f1e05a" />
-      <text x="264.0524781341108" y="148" font-size="12" fill="#94a3b8">175</text>
+      <rect x="230" y="138" width="23.437500000000004" height="12" rx="6" fill="#f1e05a" />
+      <text x="263.4375" y="148" font-size="12" fill="#94a3b8">175</text>
 
       <text x="28" y="180" font-size="13" fill="#e2e8f0">Autre / privé</text>
-      <rect x="230" y="168" width="8.109121199500208" height="12" rx="6" fill="#64748b" />
-      <text x="248.1091211995002" y="178" font-size="12" fill="#94a3b8">59</text>
+      <rect x="230" y="168" width="7.901785714285714" height="12" rx="6" fill="#64748b" />
+      <text x="247.90178571428572" y="178" font-size="12" fill="#94a3b8">59</text>
 
       <text x="28" y="210" font-size="13" fill="#e2e8f0">Python</text>
       <rect x="230" y="198" width="3" height="12" rx="6" fill="#3572A5" />
