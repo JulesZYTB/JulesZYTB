@@ -13,33 +13,33 @@
   
       <text x="28" y="90" font-size="13" fill="#e2e8f0">BloumeSAS/UHQ-Panel-OS</text>
       <rect x="230" y="78" width="330" height="12" rx="6" fill="#60a5fa" />
-      <text x="570" y="88" font-size="12" fill="#94a3b8">887</text>
+      <text x="570" y="88" font-size="12" fill="#94a3b8">912</text>
 
       <text x="28" y="120" font-size="13" fill="#e2e8f0">BloumeSAS/bloumechat-app</text>
-      <rect x="230" y="108" width="226.5727170236753" height="12" rx="6" fill="#60a5fa" />
-      <text x="466.5727170236753" y="118" font-size="12" fill="#94a3b8">609</text>
+      <rect x="230" y="108" width="220.36184210526315" height="12" rx="6" fill="#60a5fa" />
+      <text x="460.3618421052631" y="118" font-size="12" fill="#94a3b8">609</text>
 
       <text x="28" y="150" font-size="13" fill="#e2e8f0">BloumeSAS/BloumeID</text>
-      <rect x="230" y="138" width="130.2142051860203" height="12" rx="6" fill="#60a5fa" />
-      <text x="370.2142051860203" y="148" font-size="12" fill="#94a3b8">350</text>
+      <rect x="230" y="138" width="126.64473684210527" height="12" rx="6" fill="#60a5fa" />
+      <text x="366.64473684210526" y="148" font-size="12" fill="#94a3b8">350</text>
 
       <text x="28" y="180" font-size="13" fill="#e2e8f0">BloumeSAS/UHQ-Panel-OS-Docs</text>
-      <rect x="230" y="168" width="103.42728297632469" height="12" rx="6" fill="#60a5fa" />
-      <text x="343.4272829763247" y="178" font-size="12" fill="#94a3b8">278</text>
+      <rect x="230" y="168" width="100.95394736842104" height="12" rx="6" fill="#60a5fa" />
+      <text x="340.95394736842104" y="178" font-size="12" fill="#94a3b8">279</text>
 
       <text x="28" y="210" font-size="13" fill="#e2e8f0">BloumeSAS/XAuth</text>
-      <rect x="230" y="198" width="79.61668545659526" height="12" rx="6" fill="#60a5fa" />
-      <text x="319.6166854565953" y="208" font-size="12" fill="#94a3b8">214</text>
+      <rect x="230" y="198" width="77.4342105263158" height="12" rx="6" fill="#60a5fa" />
+      <text x="317.4342105263158" y="208" font-size="12" fill="#94a3b8">214</text>
 
       <text x="28" y="240" font-size="13" fill="#e2e8f0">BloumeSAS/bloumechat-bot-starter</text>
-      <rect x="230" y="228" width="32.36753100338219" height="12" rx="6" fill="#60a5fa" />
-      <text x="272.36753100338217" y="238" font-size="12" fill="#94a3b8">87</text>
+      <rect x="230" y="228" width="31.48026315789474" height="12" rx="6" fill="#60a5fa" />
+      <text x="271.48026315789474" y="238" font-size="12" fill="#94a3b8">87</text>
 
       <text x="28" y="270" font-size="13" fill="#e2e8f0">JulesZYTB/InfinityBoost-Bot-API</text>
-      <rect x="230" y="258" width="25.298759864712512" height="12" rx="6" fill="#60a5fa" />
-      <text x="265.2987598647125" y="268" font-size="12" fill="#94a3b8">68</text>
+      <rect x="230" y="258" width="24.605263157894736" height="12" rx="6" fill="#60a5fa" />
+      <text x="264.60526315789474" y="268" font-size="12" fill="#94a3b8">68</text>
 
-      <text x="28" y="300" font-size="13" fill="#e2e8f0">JulesZYTB/SkillSync</text>
-      <rect x="230" y="288" width="21.950394588500565" height="12" rx="6" fill="#60a5fa" />
-      <text x="261.95039458850056" y="298" font-size="12" fill="#94a3b8">59</text>
+      <text x="28" y="300" font-size="13" fill="#e2e8f0">BloumeSAS/UHQ-Addon-Orders</text>
+      <rect x="230" y="288" width="22.43421052631579" height="12" rx="6" fill="#60a5fa" />
+      <text x="262.4342105263158" y="298" font-size="12" fill="#94a3b8">62</text>
 </svg>
